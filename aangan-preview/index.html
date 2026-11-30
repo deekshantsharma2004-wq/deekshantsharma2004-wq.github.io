@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/webp;base64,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" />
+    <title>Aangan — Bring Home the Goodness of Mitti</title>
+    <meta name="description" content="Handmade terracotta pots — shaped, fired and painted by hand. Delivery charge confirmed with you before you pay. Beautiful pots. Happier spaces." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="offerbar"><span id="offerText"></span></div>
+    <!-- ================= HEADER ================= -->
+    <div class="topbar">
+      <div class="bar">
+        <a class="brand" href="#home" data-page-link="home" aria-label="Aangan home">
+          <img data-m="m3" alt="Aangan mascot logo" />
+          <span><span class="name">AANGAN</span><span class="tag">APNA AANGAN, APNI MITTI</span></span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a href="#home" data-page-link="home" class="on" data-i18n="navHome">Home</a>
+          <a href="#shop" data-page-link="shop" data-i18n="navShop">Shop</a>
+          <a href="#shop" data-page-link="shop" data-spaces-link="1" data-i18n="navCollections">Collections</a>
+          <a href="#build" data-page-link="build" data-i18n="navDesign">Design Your Space</a>
+          <a href="#rewards" data-page-link="rewards" data-i18n="navRewards">Rewards</a>
+          <a href="#finder" data-page-link="finder" data-i18n="navFinder">Pot Finder</a>
+          <a href="#about" data-page-link="about" data-i18n="navAbout">About</a>
+        </nav>
+        <div class="h-actions">
+          <button class="lang-btn" id="langBtn" aria-label="Switch language to Hindi">हिंदी</button>
+          <button class="icon-btn" id="searchBtn" aria-label="Search pots">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+          </button>
+          <button class="icon-btn" id="accountBtn" aria-label="Your account and Mitti Points">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg>
+          </button>
+          <button class="bag-btn" id="bagBtn" aria-label="Open your bag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.1a1.5 1.5 0 0 1-1.5 1.4H7.7a1.5 1.5 0 0 1-1.5-1.4L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+            <span class="bag-word">Bag</span> <span class="bag-count" id="bagCount">0</span>          </button>
+        </div>
+      </div>
+      <div class="search-row" id="searchRow">
+        <input id="searchInput" type="search" placeholder="Search pots — try “mandala”, “black”, “gold leaf”…" data-i18n-ph="searchPh" aria-label="Search pots" />
+      </div>
+    </div>
+
+    <!-- ================= PAGE: HOME ================= -->
+    <div class="page on" data-page="home">
+    <!-- ================= HERO ================= -->
+    <div class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 data-i18n-html="heroH1">Bring Home<br />the Goodness of<br /><span class="script">Mitti</span></h1>
+          <p class="lede"><span data-i18n-html="heroLede"><b>Beautiful Pots. Happier Spaces.</b><br />Handmade terracotta pots — shaped, fired and painted by hand, one pot at a time. Honest clay, honest prices, and a little friend who lives right here to help you choose.</span><span class="hero-line" id="heroLine"></span></p>
+          <div class="hero-cta">
+            <a class="btn btn-orange" href="#shop" data-page-link="shop"><span data-i18n="heroExplore">Explore Collections</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-ghost" href="#build" data-page-link="build" data-i18n="heroBuild">Build Your Set</a>
+            <a class="btn btn-ghost" href="#finder" data-page-link="finder" data-i18n="heroQuiz">Pot Finder Quiz</a>
+          </div>
+          <div class="price-chips">
+            <button class="pchip" id="chipShop" data-i18n-html="chipPots">Pots from <b>…</b></button>
+            <button class="pchip" id="chipStatement" data-i18n-html="chipStatement">Statement pot <b>…</b></button>
+            <button class="pchip" id="chipSet3" data-i18n-html="chipSet3">Set of 3 <b>…</b></button>
+            <button class="pchip" id="chipSet5" data-i18n-html="chipSet5">Set of 5 <b>…</b> · free seeds</button>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-frame">
+            <video autoplay muted loop playsinline preload="metadata" data-poster="m1" aria-label="The four Aangan mascot friends playing together in a courtyard"><source data-m="m4" type="video/mp4" /></video>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="badges">
+          <div class="badge"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-5 0-8-3.2-8-8 0-5 4-9 10-10 3-.5 6 .5 6 .5S19.5 21 12 21Z"/><path d="M4 21c2-6 6-10 11-12"/></svg></span><span><b data-i18n="badgeEco">Eco-Friendly</b><span data-i18n="badgeEcoSub">100% terracotta clay</span></span></div>
+          <div class="badge"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.1 4.8L19 9l-3.6 3.3L16.4 17 12 14.6 7.6 17l1-4.7L5 9l4.9-1.2L12 3Z"/></svg></span><span><b data-i18n="badgeHand">Handmade &amp; Hand-Painted</b><span data-i18n="badgeHandSub">One pot at a time</span></span></div>
+          <div class="badge"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b data-i18n="badgeHonest">Honest Checkout</b><span data-i18n="badgeHonestSub">We confirm your order with you before you pay</span></span></div>
+          <div class="badge"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11v9H3zM14 11h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></span><span><b data-i18n="badgeShip">Shipping, No Surprises</b><span data-i18n="badgeShipSub">Delivery charge confirmed with you before you pay</span></span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MASCOT & FRIENDS STAGE ================= -->
+    <section style="padding-top:26px">
+      <div class="wrap">
+        <div class="stage">
+          <div class="stage-grid">
+            <div class="stage-vid">
+              <video autoplay muted loop playsinline preload="metadata" data-poster="m2" aria-label="The Aangan mascot waving hello with a thumbs up"><source data-m="m5" type="video/mp4" /></video>
+            </div>
+            <div>
+              <h2 data-i18n="familyH2">Meet the Whole Family</h2>
+              <div class="bubble" id="stageBubble"></div>
+              <div class="friends" id="stageFriends"></div>
+              <p class="note" data-i18n="familyNote">Every friend below is a real pot from the collection — tap one to meet it properly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat"><div class="big">88</div><div class="lbl" data-i18n="stat1">designs in the full collection</div></div>
+          <div class="stat"><div class="big" id="statPrice">…</div><div class="lbl" data-i18n="stat2">starting price — honest, no fake discounts</div></div>
+          <div class="stat"><div class="big">100%</div><div class="lbl" data-i18n="stat3">terracotta clay · zero plastic, ever</div></div>
+          <div class="stat"><div class="big">₹1 = 1 pt</div><div class="lbl" data-i18n="stat4">Mitti Points — real money off, no tricks</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SHOP BY SPACE ================= -->
+    <section id="spaces" style="padding-top:38px">
+      <div class="wrap">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2 data-i18n="spacesH2">Shop by Space</h2>
+              <p data-i18n="spacesP">Find the perfect pots for every corner of your world.</p>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="#shop" data-page-link="shop"><span data-i18n="exploreAll">Explore All</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="space-grid" id="spaceGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROMO TRIO ================= -->
+    <section style="padding-top:0">
+      <div class="wrap trio">
+        <div class="promo promo-gift has-img">
+          <img class="mini-img" data-m="m6" alt="" loading="lazy" />
+          <h3 data-i18n="promoGiftH">Perfect for Gifting</h3>
+          <p data-i18n="promoGiftP">Spread green happiness — a living gift that keeps growing.</p>
+          <button class="btn btn-orange btn-sm" data-goto="gifting" data-i18n="promoGiftB">Shop Gift Pots</button>
+        </div>
+        <div class="promo promo-design has-img">
+          <img class="mini-img" data-m="m7" alt="" loading="lazy" />
+          <h3 data-i18n="promoDesignH">Design Your AANGAN</h3>
+          <p data-i18n="promoDesignP">Visualise. Decorate. Shop. Build a set of 3, 4 or 5 — you choose every pot.</p>
+          <a class="btn btn-orange btn-sm" href="#build" data-page-link="build" data-i18n="promoDesignB">Start Designing</a>
+        </div>
+        <div class="promo promo-rewards">
+          <h3 data-i18n="promoRewardsH">AANGAN Rewards</h3>
+          <p data-i18n-html="promoRewardsP">Shop · Earn · Grow<br />Mitti Points on every order.</p>
+          <a class="btn btn-orange btn-sm" href="#rewards" data-page-link="rewards" data-i18n="promoRewardsB">See How It Works</a>
+          <div class="coin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.1 4.8L19 9l-3.6 3.3L16.4 17 12 14.6 7.6 17l1-4.7L5 9l4.9-1.2L12 3Z"/></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMMUNITY ================= -->
+    <section style="padding-top:6px">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 data-i18n="communityH2">Styled Corners, Happy Homes</h2>
+          <p data-i18n="communityP">Styling ideas from our own studio — real Aangan pots in real corners. Picture these pots in yours.</p>
+        </div>
+        <div class="community">
+          <figure><img data-m="m8" alt="Touch of Mitti pot styled in a living room" loading="lazy" /></figure>
+          <figure><img data-m="m9" alt="Blue Courtyard pot in balcony light" loading="lazy" /></figure>
+          <figure><img data-m="m10" alt="Navy Courtyard pot in a home corner" loading="lazy" /></figure>
+          <figure><img data-m="m11" alt="Dapple Handi as a dining table centrepiece" loading="lazy" /></figure>
+          <figure><img data-m="m12" alt="Rose Veil pot in a bedroom corner" loading="lazy" /></figure>
+          <figure><img data-m="m13" alt="Firozi Surahi bottle vase on a shelf" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    </div><!-- /page-home -->
+
+    <!-- ================= PAGE: SHOP ================= -->
+    <div class="page" data-page="shop">
+    <section id="shop" style="padding-top:6px">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 data-i18n="shopH2">The Collection</h2>
+          <p data-i18n-html="shopP">All 88 designs from the full Aangan catalogue — every one <b>ready to order</b>. Prices run by size and workmanship, and sets are built from the base pots. Look, compare, and plan your corners.</p>
+        </div>
+        <div class="chips" id="filterChips"></div>
+        <div class="gift-banner" id="giftBanner">
+          <span><b data-i18n="giftBannerB">Gifting more than one?</b> <span data-i18n="giftBannerT">Build a set of 3, 4 or 5 pots and save — you choose every pot.</span></span>
+          <a class="btn btn-green btn-sm" href="#build" data-page-link="build" data-i18n="giftBannerBtn">Build a Gift Set</a>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="caption" style="margin-top:18px" data-i18n="potOnlyLine">You receive the pot only — the plant, soil, saucer and stand seen in the previews are not included.</p>
+      </div>
+    </section>
+
+    </div><!-- /page-shop -->
+
+    <!-- ================= PAGE: BUILD A SET ================= -->
+    <div class="page" data-page="build">
+    <!-- ================= BUILD A SET ================= -->
+    <section id="build-set" style="padding-top:6px">
+      <div class="wrap">
+        <div class="panel">
+          <div class="set-wrap">
+            <div>
+              <h2 style="font-size:clamp(1.6875rem,3.8vw,2.25rem)" data-i18n="buildH2">Design Your Space, One Set at a Time</h2>
+              <p style="color:var(--ink-soft);margin-top:10px" data-i18n="buildP">Three simple steps. Pick a size, tap the pots you love, and check your saving — every pot in the set is your choice.</p>
+              <div style="margin-top:22px">
+                <span class="step-tag"><span class="n">1</span> <span data-i18n="stepTag1">Choose your set size</span></span>
+                <div class="size-pills" id="sizePills" style="margin-top:10px">
+                  <button class="size-pill" data-n="3">Set of 3<small>…</small></button>
+                  <button class="size-pill" data-n="4">Set of 4<small>…</small></button>
+                  <button class="size-pill on" data-n="5">Set of 5<small>…</small></button>
+                </div>
+              </div>
+              <div class="summary-card">
+                <span class="step-tag"><span class="n">3</span> <span data-i18n="stepTag3">Your set so far</span></span>
+                <div class="tray" id="tray" style="margin:14px 0 6px"></div>
+                <div class="bs-row"><span data-i18n="bsChosen">Pots chosen</span><span id="bsCount">0 of 5</span></div>
+                <div class="bs-row"><span data-i18n="bsOneByOne">If bought one by one</span><span id="bsSingle">₹0</span></div>
+                <div class="bs-row save"><span data-i18n="bsYouSave">You save with the set</span><span id="bsSave">₹0</span></div>
+                <div class="bs-row total"><span data-i18n="bsSetPrice">Set price</span><span id="bsTotal">—</span></div>
+                <p class="caption" id="seedNote" data-i18n="seedNote">The Set of 5 also includes a free seed packet — plant your pots, grow something lovely.</p>
+                <button class="btn btn-green" id="addSetBtn" style="margin-top:14px;width:100%" disabled data-i18n="addSet">Add Set to Bag</button>
+                <p class="caption" style="margin-top:10px" data-i18n="buildNote">Sets are built from the base pots. The statement pot and the larger pots are sold on their own.</p>
+                <p class="caption" style="margin-top:6px" data-i18n="potOnlyLine">You receive the pot only — the plant, soil, saucer and stand seen in the previews are not included.</p>
+              </div>
+            </div>
+            <div>
+              <span class="step-tag"><span class="n">2</span> <span data-i18n="stepTag2">Tap pots to place them on your tray</span></span>
+              <p class="caption" style="margin:8px 0 14px" data-i18n="pickerNote">Tap again to remove. Mix colours and styles however you like — the set price stays the same.</p>
+              <div class="picker" id="picker"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </div><!-- /page-build -->
+
+    <!-- ================= PAGE: POT FINDER ================= -->
+    <div class="page" data-page="finder">
+    <section style="padding-top:6px">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 data-i18n="finderH2">Pot Finder</h2>
+          <p data-i18n="finderP">Not sure which pot belongs in your corner? Answer three quick questions — Saathi, your Aangan friend, does the rest.</p>
+        </div>
+        <div class="quiz-box" id="quizBox"></div>
+        <p class="caption" style="margin-top:16px" data-i18n="finderNote">Every match is a real pot from the collection, at its real price. Pot only — plant, soil, saucer and stand are not included.</p>
+      </div>
+    </section>
+    </div><!-- /page-finder -->
+
+    <!-- ================= PAGE: REWARDS ================= -->
+    <div class="page" data-page="rewards">
+    <!-- ================= REWARDS ================= -->
+    <section id="rewards" style="padding-top:6px">
+      <div class="wrap">
+        <div class="rewards-band">
+          <h2><span data-i18n="rewardsH2a">AANGAN Rewards</span> — <span class="script">Mitti Points</span></h2>
+          <p class="sub" data-i18n="rewardsSub">Our way of saying thank you. Every order grows your Mitti Points, and your points grow into money off your next pots. Simple rules, in plain words:</p>
+          <div class="rules">
+            <div class="rule"><div class="n">1</div><h3 data-i18n="rule1H">You earn as you shop</h3><p data-i18n="rule1P">Earn Mitti Points for every pot in your order, added once your order is confirmed. Points are real money off a future order — no confusing maths.</p></div>
+            <div class="rule"><div class="n">2</div><h3 data-i18n="rule2H">Use them your way</h3><p data-i18n="rule2P">Use your points on larger orders. Points come off your pots — they don’t apply to delivery charges.</p></div>
+            <div class="rule"><div class="n">3</div><h3 data-i18n="rule3H">45 days to enjoy them</h3><p data-i18n="rule3P">Points stay valid for 45 days from the day you earn them — plenty of time to plan your next corner.</p></div>
+          </div>
+          <span class="points-pill"><span data-i18n="pointsBal">Your Mitti Points balance:</span> <b id="pointsBalance">0 pts</b></span>
+        </div>
+      </div>
+    </section>
+
+    </div><!-- /page-rewards -->
+
+    <!-- ================= PAGE: ABOUT ================= -->
+    <div class="page" data-page="about">
+    <!-- ================= ABOUT + FAQ ================= -->
+    <section id="about" style="padding-top:6px">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 data-i18n="aboutH2">Honest Pots, Honestly Sold</h2>
+          <p data-i18n="aboutP">Aangan pots are handmade by skilled potters — shaped on the wheel, sun-dried, fired, and painted by hand. No plastic, no shortcuts. The price you see is the price of the pot — and the delivery charge for your address is confirmed with you before you pay, never added quietly afterwards.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary data-i18n="faqQ1">What exactly do I receive?</summary>
+            <div class="ans" data-i18n="faqA1">The pot only. Photos may show a plant, soil, a saucer or a stand with the pot — none of these are included. Your pot arrives ready for your own plant and soil.</div>
+          </details>
+          <details>
+            <summary data-i18n="faqQ2">How do the sets work?</summary>
+            <div class="ans" id="faqSetsAns">Choose any of the base pots, mixed as you like. A Set of 3, a Set of 4 and a Set of 5 each cost less than the same pots bought one by one — and the Set of 5 includes a free seed packet. The statement pot and the larger pots are sold on their own and aren’t part of the sets.</div>
+          </details>
+          <details>
+            <summary data-i18n="faqQ3">What about shipping?</summary>
+            <div class="ans" data-i18n="faqA3">We have not fixed shipping rates yet, so no rate is promised here — the delivery charge for your address will be confirmed with you when we confirm your order, before you pay anything, never added quietly afterwards.</div>
+          </details>
+          <details>
+            <summary data-i18n="faqQ4">How do I pay?</summary>
+            <div class="ans" data-i18n="faqA4">UPI, credit or debit cards, and net banking — whichever suits you. You pay only after we confirm your order with you: send your order request, we confirm your pots and the delivery charge on your phone, and then you pay. Nothing is charged before that.</div>
+          </details>
+          <details>
+            <summary data-i18n="faqQ5">How do I care for a terracotta pot?</summary>
+            <div class="ans" data-i18n="faqA5">Terracotta breathes, so soil dries a little faster than in plastic — water when the top layer of soil feels dry. Wipe the pot with a soft, dry cloth to keep the hand-painted colours bright, and keep it on a flat, dry surface.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    </div><!-- /page-about -->
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot">
+          <div class="foot-brand">
+            <img data-m="m3" alt="Aangan mascot" />
+            <span class="name">AANGAN</span>
+            <p style="color:#A9BC8E;max-width:360px;margin:12px 0 0">Apna Aangan, Apni Mitti. Handmade terracotta pots — beautiful pots for happier spaces.</p>
+          </div>
+          <div>
+            <h3 data-i18n="footShop">Shop</h3>
+            <a href="#shop" data-page-link="shop" data-i18n="footCollection">The Collection</a>
+            <a href="#home" data-page-link="home" data-spaces-link="1" data-i18n="footSpaces">Shop by Space</a>
+            <a href="#build" data-page-link="build" data-i18n="footBuild">Build a Set</a>
+            <a href="#finder" data-page-link="finder" data-i18n="footFinder">Pot Finder Quiz</a>
+            <a href="#rewards" data-page-link="rewards" data-i18n="footPoints">Mitti Points</a>
+          </div>
+          <div>
+            <h3 data-i18n="footKnow">Good to Know</h3>
+            <a href="#about" data-page-link="about" data-i18n="footStory">Our Story &amp; FAQ</a>
+            <a href="#shop" data-page-link="shop" id="footPrice1">Pots and Sets</a>
+            <a href="#build" data-page-link="build" id="footPrice2">Set Prices &amp; Savings</a>
+            <a href="#" id="adminLink">Mascot Admin</a>
+            <div class="legal-links">
+              <a href="#" data-legal="terms" data-i18n="legalTerms">Terms</a>
+              <a href="#" data-legal="privacy" data-i18n="legalPrivacy">Privacy</a>
+              <a href="#" data-legal="shipping" data-i18n="legalShipping">Shipping</a>
+              <a href="#" data-legal="returns" data-i18n="legalReturns">Returns</a>
+            </div>
+          </div>
+        </div>
+        <div class="foot-note">© 2026 Aangan. Pot only — plant, soil, saucer and stand are not included with any pot. Prices are final; shipping, where charged, is confirmed with you when your order is confirmed, before you pay.</div>
+      </div>
+    </footer>
+
+    <!-- ================= BAG DRAWER ================= -->
+    <div class="scrim" id="scrim"></div>
+    <aside class="drawer" id="bagDrawer" aria-label="Your bag">
+      <header>
+        <h3 data-i18n="bagTitle">Your Bag</h3>
+        <button class="icon-btn" id="closeBag" aria-label="Close bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </header>
+      <div class="items" id="bagItems"></div>
+      <div class="footbox">
+        <div class="bs-row"><span data-i18n="bagSubtotal">Subtotal</span><span id="bagSubtotal">₹0</span></div>
+        <p class="caption" style="margin:6px 0 6px" data-i18n="bagShipNote">We have not fixed shipping rates yet. The delivery charge for your address will be confirmed with you when we confirm your order, before you pay.</p>
+        <p class="caption" style="margin:0 0 14px" data-i18n="potOnlyLine">You receive the pot only — the plant, soil, saucer and stand seen in the previews are not included.</p>
+        <button class="btn btn-orange" id="checkoutBtn" style="width:100%" data-i18n="bagCheckout">Proceed to Checkout</button>
+      </div>
+    </aside>
+
+    <!-- ================= PRODUCT MODAL ================= -->
+    <div class="modal" id="productModal" role="dialog" aria-modal="true">
+      <div class="sheet">
+        <button class="x-btn" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div class="pd">
+          <div class="gal">
+            <div class="main-ph"><img id="pdImg" data-m="m14" alt="" /></div>
+            <div class="gal-label" id="pdGalLabel"></div>
+            <div class="thumbs" id="pdThumbs"></div>
+            <p class="caption" id="pdCaption" style="margin-top:12px">Design previews (renders) of this pot, styled with plants and props. You receive the pot only — plant, soil, saucer and stand are not included.</p>
+          </div>
+          <div class="info">
+            <div class="crumb"><span data-i18n="crumbHome">Home</span> &nbsp;›&nbsp; <span data-i18n="crumbColl">The Collection</span> &nbsp;›&nbsp; <span id="pdCrumb"></span></div>
+            <h3 id="pdName"></h3>
+            <p class="en" id="pdEn"></p>
+            <div class="price" id="pdPrice"></div>
+            <p class="caption" id="pdNote"></p>
+            <div class="feat">
+              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-5 0-8-3.2-8-8 0-5 4-9 10-10 3-.5 6 .5 6 .5S19.5 21 12 21Z"/><path d="M4 21c2-6 6-10 11-12"/></svg><span data-i18n="featTerra">100% Terracotta</span></div>
+              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4Z"/><path d="M13.5 6.5l3 3"/></svg><span data-i18n="featHand">Hand-painted Design</span></div>
+              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span data-i18n="featInOut">Indoor &amp; Outdoor</span></div>
+            </div>
+            <div id="pdBuyRow" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+              <span class="qty" style="margin:0">
+                <button id="pdMinus" aria-label="One less">−</button><span id="pdQty">1</span><button id="pdPlus" aria-label="One more">+</button>
+              </span>
+              <button class="btn btn-orange" id="pdAdd" style="flex:1;min-width:180px" data-i18n="pdAdd">Add to Bag</button>
+            </div>
+            <div class="earn-line" id="pdEarn"></div>
+            <div class="soon-box" id="pdSoon" style="display:none"></div>
+            <div class="tabs" id="pdTabs">
+              <button class="on" data-tab="desc" data-i18n="tabDesc">Description</button>
+              <button data-tab="specs" data-i18n="tabSpecs">Specifications</button>
+              <button data-tab="style" data-i18n="tabStyle">Styling Ideas</button>
+            </div>
+            <div class="tabpane" id="pdPane"></div>
+          </div>
+        </div>
+        <div class="also">
+          <h4 data-i18n="pdAlso">You May Also Like</h4>
+          <div class="also-grid" id="pdAlso"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= CHECKOUT / ACCOUNT MODAL ================= -->
+    <div class="modal" id="flowModal" role="dialog" aria-modal="true">
+      <div class="sheet" style="max-width:720px">
+        <button class="x-btn" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div id="flowBody"></div>
+      </div>
+    </div>
+
+    <!-- ================= CHAT ================= -->
+    <button class="chat-fab" id="chatFab" aria-label="Chat with your Aangan friend">
+      <img data-m="m3" alt="" />
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat with Aangan Saathi">
+      <div class="chat-head">
+        <img data-m="m3" alt="" id="chatAvatar" />
+        <div><div class="nm" id="chatName">Aangan Saathi</div><div class="st" data-i18n="chatStatus">Your pot-picking companion</div></div>
+        <button id="chatClose" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-body" id="chatBody"></div>
+      <div class="quick" id="chatQuick"></div>
+      <form class="chat-input" id="chatForm">
+        <input id="chatInput" type="text" placeholder="Ask me — prices, sets, care…" data-i18n-ph="chatPh" autocomplete="off" aria-label="Type your question" />
+        <button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg></button>
+      </form>
+    </div>
+
+    <!-- ================= MOBILE BOTTOM NAV ================= -->
+    <nav class="bottom-nav" aria-label="Mobile">
+      <button class="on" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span data-i18n="bnHome">Home</span></button>
+      <button data-nav="shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.1a1.5 1.5 0 0 1-1.5 1.4H7.7a1.5 1.5 0 0 1-1.5-1.4L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span data-i18n="bnShop">Shop</span></button>
+      <button data-nav="rewards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8s-4.5.3-4.5-2.2C7.5 3.6 12 4 12 8ZM12 8s4.5.3 4.5-2.2C16.5 3.6 12 4 12 8Z"/></svg><span data-i18n="bnRewards">Rewards</span></button>
+      <button data-nav="account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg><span data-i18n="bnAccount">Account</span></button>
+    </nav>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data01.js"></script>
+<script src="data02.js"></script>
+<script src="data03.js"></script>
+<script src="data04.js"></script>
+<script src="data05.js"></script>
+<script src="data06.js"></script>
+<script src="data07.js"></script>
+<script src="data08.js"></script>
+<script src="data09.js"></script>
+<script src="data10.js"></script>
+<script src="data11.js"></script>
+<script src="data12.js"></script>
+<script src="data13.js"></script>
+<script src="massets1.js"></script>
+<script src="massets2.js"></script>
+<script src="massets3.js"></script>
+<script>(function(){var M=window.__M||{};document.querySelectorAll('[data-m]').forEach(function(el){var v=M[el.getAttribute('data-m')];if(v){el.setAttribute('src',v);if(el.tagName==='SOURCE'&&el.parentElement&&el.parentElement.tagName==='VIDEO'){el.parentElement.load();}}});document.querySelectorAll('[data-poster]').forEach(function(el){var v=M[el.getAttribute('data-poster')];if(v)el.setAttribute('poster',v);});})();</script>
+<script src="app.js"></script>
+  </body>
+</html>
